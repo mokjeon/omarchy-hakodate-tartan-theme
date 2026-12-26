@@ -22,11 +22,12 @@
 
 ## 壁紙
 
-`backgrounds/` に3枚入っています。
+`backgrounds/` に4枚入っています。
 
 - `0-hakodate-tartan.jpg` — タータン柄を全面に敷き、紺のベールで落ち着かせた壁紙
 - `1-hisao-juran-beer-bar.jpg` — ビアバーのカウンターで作家・久生十蘭が飲んでいる光景のデッサン。右下に「Mais où sont les neiges d'antan ?」
 - `2-glay-hachimanzaka.jpg` — 函館・八幡坂を談笑しながら歩くGLAYのメンバーを描いたモノクロの絵
+- `3-motomachi-kyujo.jpg` — 雪の夜、酒肴処「元町九条」前で立ち話をする栗本鋤雲とメルメ・カション、和服姿で歩いてくる女性を描いた絵
 
 ## インストール
 
