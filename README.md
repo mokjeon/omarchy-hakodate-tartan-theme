@@ -22,10 +22,11 @@
 
 ## 壁紙
 
-`backgrounds/` に2枚入っています。
+`backgrounds/` に3枚入っています。
 
 - `0-hakodate-tartan.jpg` — タータン柄を全面に敷き、紺のベールで落ち着かせた壁紙
 - `1-hakodate-tartan-band.jpg` — 静かな紺地に、タータンの帯を一本引いた壁紙
+- `2-hisao-juran-beer-bar.jpg` — ビアバーのカウンターで作家・久生十蘭が飲んでいる光景のデッサン。右下に「Mais où sont les neiges d'antan ?」
 
 ## インストール
 
