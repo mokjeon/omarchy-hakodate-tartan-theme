@@ -1,0 +1,28 @@
+# Hakodate Tartan — an Omarchy theme
+# Motif: deep navy, crimson, plum, olive-khaki and pale thread lines
+# sampled from the Hakodate tartan pattern.
+
+accent               = "#c23b40"
+cursor               = "#e8dde0"
+foreground           = "#e8dde0"
+background           = "#101e33"
+selection_foreground = "#ffffff"
+selection_background = "#8e2f38"
+
+# 16-color terminal palette (ANSI 0-15)
+color0  = "#1c2b42"  # black — deep navy
+color1  = "#c23b40"  # red — tartan crimson
+color2  = "#8a8f5c"  # green — olive thread
+color3  = "#c2a15c"  # yellow — khaki thread
+color4  = "#3d6a9e"  # blue — navy field, lifted
+color5  = "#9a5a78"  # magenta — plum
+color6  = "#5f8a96"  # cyan — slate
+color7  = "#cbbfc2"  # white — pale thread
+color8  = "#4a3f52"  # bright black — plum gray
+color9  = "#e05a5e"  # bright red
+color10 = "#aab877"  # bright green
+color11 = "#dec07a"  # bright yellow
+color12 = "#6f9cc4"  # bright blue
+color13 = "#c07fa0"  # bright magenta
+color14 = "#8ab6c0"  # bright cyan
+color15 = "#f2e9ea"  # bright white
