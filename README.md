@@ -22,7 +22,7 @@
 
 ## 壁紙
 
-`backgrounds/` に9枚入っています。
+`backgrounds/` に10枚入っています。
 
 - `0-hakodate-tartan.jpg` — 赤地の函館タータン柄を全面に敷き、少し落ち着かせた壁紙
 - `1-hisao-juran-beer-bar.jpg` — ビアバーのカウンターで作家・久生十蘭が飲んでいる光景のデッサン。右下に「Mais où sont les neiges d'antan ?」
@@ -36,6 +36,8 @@
 - `7-urayakei.jpg` — 函館山の逆側の山から見た函館の裏夜景です。印象派の画風で描きました
 
 - `8-hasegawa-brothers.jpg` — 公立はこだて未来大学前の芝生で寛ぐ長谷川海太郎・潾二郎・濬・四郎の4兄弟のスケッチ
+
+- `9-tsutaya-starbucks.jpg` — 函館蔦屋書店のスターバックスで向かい合ってコーヒーを飲むフィリップ・グロード神父とカール・レイモン
 
 ## インストール
 
