@@ -4,35 +4,35 @@
 
 mode = "dark"
 
-accent               = "#c23b40"
-cursor               = "#e8dde0"
-foreground           = "#e8dde0"
-background           = "#101e33"
+accent               = "#ef5560"
+cursor               = "#f6e8ea"
+foreground           = "#f3e6e8"
+background           = "#12223c"
 selection_foreground = "#ffffff"
-selection_background = "#8e2f38"
+selection_background = "#b23440"
 
 # 16-color terminal palette (ANSI 0-15)
-color0  = "#1c2b42"  # black — deep navy
-color1  = "#c23b40"  # red — tartan crimson
-color2  = "#8a8f5c"  # green — olive thread
-color3  = "#c2a15c"  # yellow — khaki thread
-color4  = "#3d6a9e"  # blue — navy field, lifted
-color5  = "#9a5a78"  # magenta — plum
-color6  = "#5f8a96"  # cyan — slate
-color7  = "#cbbfc2"  # white — pale thread
-color8  = "#4a3f52"  # bright black — plum gray
-color9  = "#e05a5e"  # bright red
-color10 = "#aab877"  # bright green
-color11 = "#dec07a"  # bright yellow
-color12 = "#6f9cc4"  # bright blue
-color13 = "#c07fa0"  # bright magenta
-color14 = "#8ab6c0"  # bright cyan
-color15 = "#f2e9ea"  # bright white
+color0  = "#2a3e5e"  # black — deep navy
+color1  = "#ef5560"  # red — tartan crimson
+color2  = "#a9c656"  # green — olive thread
+color3  = "#eab84c"  # yellow — khaki thread
+color4  = "#548fe0"  # blue — navy field, lifted
+color5  = "#cf7ab2"  # magenta — plum
+color6  = "#57c0cc"  # cyan — slate
+color7  = "#e2d4d8"  # white — pale thread
+color8  = "#655a7a"  # bright black — plum gray
+color9  = "#ff8a8e"  # bright red
+color10 = "#cde87e"  # bright green
+color11 = "#f6d87a"  # bright yellow
+color12 = "#8abcf2"  # bright blue
+color13 = "#e8a8cc"  # bright magenta
+color14 = "#8edce6"  # bright cyan
+color15 = "#fffafa"  # bright white
 
 # Named palette colors (same values as color1-color6)
-red     = "#c23b40"
-green   = "#8a8f5c"
-yellow  = "#c2a15c"
-blue    = "#3d6a9e"
-magenta = "#9a5a78"
-cyan    = "#5f8a96"
+red     = "#ef5560"
+green   = "#a9c656"
+yellow  = "#eab84c"
+blue    = "#548fe0"
+magenta = "#cf7ab2"
+cyan    = "#57c0cc"

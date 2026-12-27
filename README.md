@@ -10,13 +10,13 @@
 
 | 役割 | 色 | 由来 |
 | --- | --- | --- |
-| background | `#101e33` | タータンの紺地を沈めた色 |
-| foreground | `#e8dde0` | 淡い糸のライン |
-| accent | `#c23b40` | 深紅の格子 |
-| green | `#8a8f5c` | オリーブの糸 |
-| yellow | `#c2a15c` | カーキの糸 |
-| blue | `#3d6a9e` | 紺地を持ち上げた色 |
-| magenta | `#9a5a78` | プラム |
+| background | `#12223c` | タータンの紺地を沈めた色 |
+| foreground | `#f3e6e8` | 淡い糸のライン |
+| accent | `#ef5560` | 深紅の格子 |
+| green | `#a9c656` | オリーブの糸 |
+| yellow | `#eab84c` | カーキの糸 |
+| blue | `#548fe0` | 紺地を持ち上げた色 |
+| magenta | `#cf7ab2` | プラム |
 
 全22色は [`colors.toml`](colors.toml) に定義されています。ターミナル、Waybar、Hyprlandの枠、btop、通知などへ自動で反映されます。
 
