@@ -2,6 +2,8 @@
 # Motif: deep navy, crimson, plum, olive-khaki and pale thread lines
 # sampled from the Hakodate tartan pattern.
 
+mode = "dark"
+
 accent               = "#c23b40"
 cursor               = "#e8dde0"
 foreground           = "#e8dde0"
@@ -26,3 +28,11 @@ color12 = "#6f9cc4"  # bright blue
 color13 = "#c07fa0"  # bright magenta
 color14 = "#8ab6c0"  # bright cyan
 color15 = "#f2e9ea"  # bright white
+
+# Named palette colors (same values as color1-color6)
+red     = "#c23b40"
+green   = "#8a8f5c"
+yellow  = "#c2a15c"
+blue    = "#3d6a9e"
+magenta = "#9a5a78"
+cyan    = "#5f8a96"
